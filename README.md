@@ -1,12 +1,12 @@
 # Regxact
 
-> **Archived** I stopped development 2026-06-27. 
+> **Archived:** I stopped development 2026-06-27. 
 
 Regxact started as a regex safety layer for Rust: macros for common patterns (email, UUID, IPv4/IPv6, JWT, etc.), a builder API, test safety checkers, and a static analyzer meant to catch catastrophic-backtracking (ReDoS) patterns before they ever ran.
 
 ## Why I built it
 
-Regex is one of software's biggest footguns. Malformed regex patterns have taken down large systems, and most developers avoid writing regex by copying from Google/StackOverflow/AI without fully understanding what they pasted. The idea was to hand developers safe, pre-built pattern macros so they'd rarely touch raw regex, and to statically flag dangerous patterns for the cases where they did.
+Regex is one of software's biggest footguns. Malformed regex patterns have taken down large systems in the past, and most developers avoid writing regex by copying from Google/StackOverflow/AI without fully understanding what they pasted. The idea was to hand developers safe, pre-built pattern macros so they'd rarely touch raw regex, and to statically flag dangerous patterns for the cases where they did.
 
 ## Why I stopped
 
